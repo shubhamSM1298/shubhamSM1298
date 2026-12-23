@@ -1,12 +1,11 @@
 <div align="center">
 
 <!-- Animated Typing Header -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=720&lines=Hi+%F0%9F%91%8B%2C+I'm+Shubham+Mallya;M.Tech+in+Defence+Technology;Ex-Software+Engineer+%40+Honeywell+(3+Yrs);Cloud+%7C+AI+%7C+Optimisation+%7C+Full-Stack" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=760&lines=Hi+%F0%9F%91%8B%2C+I'm+Shubham+Mallya;M.Tech+Defence+Technology+%40+IIT+Hyderabad;Ex-Software+Engineer+%40+Honeywell+(3+Yrs);Cloud+%7C+AI+%7C+Optimisation+%7C+Full-Stack" alt="Typing SVG" />
 
 <p align="center">
   <a href="mailto:mallyashubham@gmail.com"><img src="https://img.shields.io/badge/Email-mallyashubham%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://linkedin.com/in/YOUR-LINKEDIN-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://shaadi-seating-solver-tcia9k.amplify.app"><img src="https://img.shields.io/badge/Live_Demo-Event_Seating_Studio-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" /></a>
 </p>
 
 </div>
@@ -15,10 +14,10 @@
 
 ### 🚀 About Me
 
-- 🎓 Currently pursuing **M.Tech in Defence Technology** *(B.Tech in Computer Engineering, VIT — 8.69 CGPA)*
+- 🎓 Currently pursuing **M.Tech in Defence Technology** at **IIT Hyderabad** *(B.Tech in Computer Engineering, VIT — 8.69 CGPA)*
 - 💼 **3 years of industry experience as a Software Engineer at Honeywell** (Aug 2023 – Aug 2026), building scalable **Tridium Niagara Framework** building-automation systems & high-performance UI components in **Java** and **JavaScript**
 - 🏆 Cleared the **GATE examination consecutively for 3 years** (`2024 – 2026`)
-- ☁️ Passionate about **AWS Serverless Architecture**, **Applied AI (Amazon Bedrock, CV)**, **Constraint Optimisation (Google OR-Tools)**, and **Defence & Autonomous Systems**
+- ☁️ Passionate about **Defence & Autonomous Systems**
 - 🤝 Open to collaborating on **AI for Defence**, **Cloud-Native Engineering**, and **Optimisation / Full-Stack** projects
 
 ---
